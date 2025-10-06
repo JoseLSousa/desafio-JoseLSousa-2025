@@ -53,7 +53,7 @@ class AbrigoAnimais {
 
     return { lista: resultados }
   }
-
+sssds
   validarAnimais(ordemAnimais) {
     const nomes = ordemAnimais.split(',');
     const set = new Set()
